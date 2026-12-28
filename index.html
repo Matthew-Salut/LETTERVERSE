@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; media-src 'self' blob:; font-src 'self' data:">
+  <title>LETTERVERSE | Learn letters, discover sounds</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" id="brand-home" aria-label="Go to welcome page">
+        <span class="brand-mark">L</span><span>LETTER<span class="brand-accent">VERSE</span></span>
+      </button>
+      <div class="topbar-actions">
+        <button class="icon-button" id="music-toggle" title="Toggle background music" aria-label="Toggle music">♫</button>
+        <button class="icon-button" id="settings-toggle" title="Audio settings" aria-label="Audio settings">⚙</button>
+      </div>
+    </header>
+    <main id="app" tabindex="-1" aria-live="polite"></main>
+    <footer class="footer"><span>PLAY • LISTEN • LEARN</span><span>Teacher-guided learning for little learners</span></footer>
+  </div>
+  <div id="modal-root"></div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
